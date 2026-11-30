@@ -1,0 +1,23 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 800px;
+    width: 50%;
+    margin: 0 auto;
+    display: grid;
+    gap: 20px;
+}
+
+.default {
+    background-color: antiquewhite;
+    color: darkslategray;
+    font-weight: 500;
+}
+
+.darkmode {
+    background-color: darkslategray;
+    color: antiquewhite;
+    font-weight: 500;
+}
